@@ -37,7 +37,7 @@ This project does that in two stages:
 
 The BPI Challenge 2019 event log records the purchasing process of a large multinational: purchase order creation, goods receipts, invoices, payments, price changes and the user who performed each step. Vendor and user names are anonymised.
 
-> Van Dongen, B.F., Dataset BPI Challenge 2019. 4TU.Centre for Research Data. https://doi.org/10.4121/uuid:d06aff4b-79f0-45e6-8ec8-e19730c248f1
+> van Dongen, B.F., Dataset BPI Challenge 2019. 4TU.Centre for Research Data. https://doi.org/10.4121/uuid:d06aff4b-79f0-45e6-8ec8-e19730c248f1
 
 The raw data is not included in this repository. Download it from the DOI above.
 
@@ -216,4 +216,4 @@ Built with Claude (Anthropic) as a coding and analysis assistant. I chose the pr
 
 ---
 
-**Author:** Sean · [LinkedIn](#) · [Portfolio](https://seanchrstain.github.io)
+**Author:** Sean · [LinkedIn](https://www.linkedin.com/in/seanchristain) · [Portfolio](https://seanchrstain.github.io)
