@@ -1,0 +1,12 @@
+{
+  "name": "P2P Audit",
+  "dataColors": ["#0F766E", "#C2410C", "#9CA3AF", "#1F2A44", "#5EAAA0", "#D1D5DB"],
+  "background": "#FFFFFF",
+  "foreground": "#1F2937",
+  "tableAccent": "#0F766E",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#1F2A44" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#6B7280" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 24, "color": "#1F2A44" }
+  }
+}

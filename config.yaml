@@ -1,0 +1,36 @@
+t1:
+  name: Paid before goods receipt
+  high_days: 30
+
+t2:
+  name: Price changed after invoice, no payment block
+  high_days: 30
+
+t3:
+  name: Segregation of duties conflict
+  person_prefix: user_
+  high_value_eur: 100000
+  pairs:
+    - [Create Purchase Order Item, Record Goods Receipt]
+    - [Change Price, Record Invoice Receipt]
+    - [Change Price, Remove Payment Block]
+    - [Change Price, Clear Invoice]
+
+t4:
+  name: More invoices than goods receipts
+  medium_extra: 2
+  high_extra: 3
+
+t5:
+  name: Goods received, not invoiced
+  timing_days: 30
+  high_days: 90
+
+paths:
+  batches: C:/projects/p2p-audit/data/batches
+  monitor: C:/projects/p2p-audit/data/monitor
+monitoring:
+  start: "2018-01-01"
+  auto_clear_tests: [T4, T5]
+  overdue_cycles: 1
+  escalate_cycles: 2
